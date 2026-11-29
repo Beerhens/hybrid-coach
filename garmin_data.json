@@ -1,9 +1,16 @@
 {
-  "last_updated": "28.11.2026 05:25",
-  "total_km": 38.4,
+  "last_updated": "29.11.2026 05:28",
+  "total_km": 42.6,
   "run_count": 4,
   "workout_count": 2,
   "activities": [
+    {
+      "date": "2026-11-28",
+      "name": "Köln Laufen",
+      "km": 13.87,
+      "pace": "5:32/km",
+      "hr": 156
+    },
     {
       "date": "2026-11-26",
       "name": "Hyrox",
@@ -38,13 +45,6 @@
       "km": 12.57,
       "pace": "5:52/km",
       "hr": 132
-    },
-    {
-      "date": "2026-11-21",
-      "name": "Köln - Basis",
-      "km": 9.65,
-      "pace": "6:33/km",
-      "hr": 131
     }
   ]
 }
