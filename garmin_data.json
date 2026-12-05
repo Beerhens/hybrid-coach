@@ -1,9 +1,16 @@
 {
-  "last_updated": "04.12.2026 05:35",
+  "last_updated": "05.12.2026 05:27",
   "total_km": 13.9,
   "run_count": 1,
-  "workout_count": 2,
+  "workout_count": 3,
   "activities": [
+    {
+      "date": "2026-12-04",
+      "name": "Hyrox",
+      "km": 0.0,
+      "pace": "-",
+      "hr": 134
+    },
     {
       "date": "2026-12-02",
       "name": "Hyrox",
