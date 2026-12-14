@@ -1,8 +1,8 @@
 {
-  "last_updated": "13.12.2026 06:34",
+  "last_updated": "14.12.2026 06:25",
   "total_km": 9.4,
   "run_count": 1,
-  "workout_count": 2,
+  "workout_count": 1,
   "activities": [
     {
       "date": "2026-12-11",
@@ -17,13 +17,6 @@
       "km": 9.42,
       "pace": "5:56/km",
       "hr": 157
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Tennis",
-      "km": 0.86,
-      "pace": "-",
-      "hr": 130
     }
   ]
 }
