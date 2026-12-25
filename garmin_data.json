@@ -1,9 +1,16 @@
 {
-  "last_updated": "24.12.2026 11:46",
-  "total_km": 7.0,
-  "run_count": 1,
+  "last_updated": "25.12.2026 11:41",
+  "total_km": 15.6,
+  "run_count": 2,
   "workout_count": 3,
   "activities": [
+    {
+      "date": "2026-12-24",
+      "name": "Köln Laufen",
+      "km": 8.55,
+      "pace": "5:13/km",
+      "hr": 147
+    },
     {
       "date": "2026-12-23",
       "name": "Krafttraining",
