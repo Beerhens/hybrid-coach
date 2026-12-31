@@ -1,9 +1,16 @@
 {
-  "last_updated": "30.12.2026 12:03",
+  "last_updated": "31.12.2026 12:33",
   "total_km": 11.0,
   "run_count": 2,
   "workout_count": 2,
   "activities": [
+    {
+      "date": "2026-12-30",
+      "name": "Indoor-Radfahren",
+      "km": 0.0,
+      "pace": "-",
+      "hr": 140
+    },
     {
       "date": "2026-12-29",
       "name": "Krafttraining",
@@ -24,13 +31,6 @@
       "km": 8.55,
       "pace": "5:13/km",
       "hr": 147
-    },
-    {
-      "date": "2026-12-23",
-      "name": "Krafttraining",
-      "km": 0.0,
-      "pace": "-",
-      "hr": 131
     }
   ]
 }
