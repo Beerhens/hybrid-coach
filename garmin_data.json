@@ -1,9 +1,16 @@
 {
-  "last_updated": "01.01.2027 13:00",
-  "total_km": 2.4,
-  "run_count": 1,
+  "last_updated": "02.01.2027 11:39",
+  "total_km": 14.0,
+  "run_count": 2,
   "workout_count": 2,
   "activities": [
+    {
+      "date": "2027-01-01",
+      "name": "Rösrath Laufen",
+      "km": 11.58,
+      "pace": "5:29/km",
+      "hr": 129
+    },
     {
       "date": "2026-12-30",
       "name": "Indoor-Radfahren",
